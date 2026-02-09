@@ -1,0 +1,9 @@
+# Python requirements for TaskPilot
+
+# No external dependencies required for core functionality
+# The system is designed to work with Python standard library only
+
+# Optional dependencies for enhanced functionality:
+# rich>=13.0.0         # For better terminal formatting (optional)
+# httpx>=0.24.0        # For async HTTP requests (if integrating real APIs)
+# openai>=1.0.0        # For LLM integration (optional)
